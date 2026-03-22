@@ -5,4 +5,5 @@ This is a project-based MySQL repository demonstrating database design and SQL q
 🛠️ Technologies
 
 MySQL
+
 SQL
